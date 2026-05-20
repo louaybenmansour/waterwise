@@ -1,0 +1,225 @@
+{
+  "version": 2,
+  "regression": {
+    "features": [
+      "Bathroom_Liters",
+      "Kitchen_Liters",
+      "Laundry_Liters",
+      "Gardening_Liters",
+      "dow",
+      "month"
+    ],
+    "coef": [
+      1.0000000000000007,
+      0.9999999999999954,
+      1.0000000000000002,
+      1.0000000000000058,
+      1.2785040206505466e-16,
+      7.7822403397945865e-16
+    ],
+    "intercept": 0.0,
+    "r2": 1.0,
+    "mae": 2.5636381906224413e-13
+  },
+  "leak_classifier": {
+    "features": [
+      "Bathroom_Liters",
+      "Kitchen_Liters",
+      "Laundry_Liters",
+      "Gardening_Liters",
+      "Total_Liters"
+    ],
+    "scaler_mean": [
+      285.95,
+      141.53,
+      149.24,
+      74.66,
+      651.38
+    ],
+    "scaler_scale": [
+      73.70486754618042,
+      43.17000231642338,
+      56.07604122974445,
+      44.16406231315231,
+      108.43207827944643
+    ],
+    "coef": [
+      1.0441772260061382,
+      1.6082964139136535,
+      1.0573808443324895,
+      1.2069420666624855,
+      2.388484151774649
+    ],
+    "intercept": -5.321944482777715,
+    "accuracy": 0.94,
+    "auc": 0.9972826086956521
+  },
+  "household_stats": {
+    "1": {
+      "mean_total": 600.2,
+      "std_total": 110.07815405429,
+      "mean_bathroom": 250.4,
+      "mean_kitchen": 140.4,
+      "mean_laundry": 146.4,
+      "mean_gardening": 63.0
+    },
+    "2": {
+      "mean_total": 660.5,
+      "std_total": 90.68351559131351,
+      "mean_bathroom": 261.6666666666667,
+      "mean_kitchen": 144.16666666666666,
+      "mean_laundry": 175.16666666666666,
+      "mean_gardening": 79.5
+    },
+    "3": {
+      "mean_total": 651.2,
+      "std_total": 78.44870935840818,
+      "mean_bathroom": 260.4,
+      "mean_kitchen": 143.8,
+      "mean_laundry": 168.4,
+      "mean_gardening": 78.6
+    },
+    "4": {
+      "mean_total": 717.3333333333334,
+      "std_total": 135.7684303019913,
+      "mean_bathroom": 306.0,
+      "mean_kitchen": 119.66666666666667,
+      "mean_laundry": 199.66666666666666,
+      "mean_gardening": 92.0
+    },
+    "5": {
+      "mean_total": 731.0,
+      "std_total": 80.85171612278863,
+      "mean_bathroom": 308.0,
+      "mean_kitchen": 167.33333333333334,
+      "mean_laundry": 200.66666666666666,
+      "mean_gardening": 55.0
+    },
+    "6": {
+      "mean_total": 534.5,
+      "std_total": 113.84419177103415,
+      "mean_bathroom": 289.0,
+      "mean_kitchen": 121.0,
+      "mean_laundry": 85.0,
+      "mean_gardening": 39.5
+    },
+    "7": {
+      "mean_total": 644.625,
+      "std_total": 108.53957474448795,
+      "mean_bathroom": 263.125,
+      "mean_kitchen": 172.375,
+      "mean_laundry": 147.0,
+      "mean_gardening": 62.125
+    },
+    "8": {
+      "mean_total": 666.8888888888889,
+      "std_total": 85.62190789226266,
+      "mean_bathroom": 312.22222222222223,
+      "mean_kitchen": 138.0,
+      "mean_laundry": 142.66666666666666,
+      "mean_gardening": 74.0
+    },
+    "9": {
+      "mean_total": 697.3333333333334,
+      "std_total": 79.10667902691065,
+      "mean_bathroom": 318.1666666666667,
+      "mean_kitchen": 167.83333333333334,
+      "mean_laundry": 139.83333333333334,
+      "mean_gardening": 71.5
+    },
+    "10": {
+      "mean_total": 693.5,
+      "std_total": 137.950474204815,
+      "mean_bathroom": 330.25,
+      "mean_kitchen": 134.25,
+      "mean_laundry": 155.25,
+      "mean_gardening": 73.75
+    },
+    "11": {
+      "mean_total": 598.5,
+      "std_total": 71.96990111613789,
+      "mean_bathroom": 285.25,
+      "mean_kitchen": 126.0,
+      "mean_laundry": 113.5,
+      "mean_gardening": 73.75
+    },
+    "12": {
+      "mean_total": 626.0,
+      "std_total": 139.39051002745592,
+      "mean_bathroom": 232.5,
+      "mean_kitchen": 139.5,
+      "mean_laundry": 156.125,
+      "mean_gardening": 97.875
+    },
+    "13": {
+      "mean_total": 618.3333333333334,
+      "std_total": 115.90225767142474,
+      "mean_bathroom": 283.3333333333333,
+      "mean_kitchen": 120.0,
+      "mean_laundry": 164.33333333333334,
+      "mean_gardening": 50.666666666666664
+    },
+    "14": {
+      "mean_total": 574.25,
+      "std_total": 95.30083945065752,
+      "mean_bathroom": 306.0,
+      "mean_kitchen": 97.0,
+      "mean_laundry": 128.25,
+      "mean_gardening": 43.0
+    },
+    "15": {
+      "mean_total": 632.125,
+      "std_total": 94.2086400344621,
+      "mean_bathroom": 288.625,
+      "mean_kitchen": 152.25,
+      "mean_laundry": 117.0,
+      "mean_gardening": 74.25
+    },
+    "16": {
+      "mean_total": 556.25,
+      "std_total": 125.85540645253717,
+      "mean_bathroom": 246.0,
+      "mean_kitchen": 114.75,
+      "mean_laundry": 104.0,
+      "mean_gardening": 91.5
+    },
+    "17": {
+      "mean_total": 752.0,
+      "std_total": 105.30432089900205,
+      "mean_bathroom": 341.6666666666667,
+      "mean_kitchen": 158.0,
+      "mean_laundry": 161.33333333333334,
+      "mean_gardening": 91.0
+    },
+    "18": {
+      "mean_total": 732.8,
+      "std_total": 95.49188447192776,
+      "mean_bathroom": 281.4,
+      "mean_kitchen": 147.6,
+      "mean_laundry": 185.6,
+      "mean_gardening": 118.2
+    },
+    "19": {
+      "mean_total": 612.0,
+      "std_total": 159.6266477335995,
+      "mean_bathroom": 311.75,
+      "mean_kitchen": 139.5,
+      "mean_laundry": 107.5,
+      "mean_gardening": 53.25
+    },
+    "20": {
+      "mean_total": 677.0,
+      "std_total": 20.663978319771825,
+      "mean_bathroom": 313.6666666666667,
+      "mean_kitchen": 141.66666666666666,
+      "mean_laundry": 168.66666666666666,
+      "mean_gardening": 53.0
+    }
+  },
+  "global_stats": {
+    "mean_total": 651.38,
+    "std_total": 108.97833905799071,
+    "p92_total": 789.24,
+    "p95_total": 802.15
+  }
+}
